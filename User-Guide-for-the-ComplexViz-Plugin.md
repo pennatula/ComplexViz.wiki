@@ -26,27 +26,34 @@ Calculate the percentage of complex components fulfilling user defined criteria 
 
 > Percentage = (x/y) * 100
 
-Mock data for complex components
-***
+**Mock data for complex components**
 
     ID  |  logFC |  Pvalue |  Complex
-  ______|________|_________|__________
+  ------|--------|---------|----------
   1234  |  1.5   |  0.01   | Complex A
   7653  |  0.5   |  0.06   | Complex A
   3452  |  0.9   |  0.03   | Complex A
   7546  |  1.7   |  0.02   | Complex B
   8465  |  1.0   |  0.08   | Complex B
 
-User defined criterion
-***
+**User defined criterion**
 logFC >=1.5 AND Pvalue <= 0.05
 
-Complex A Percentage calculation
-***
+**Complex A Percentage calculation**
 x = 1
 y = 3 
-Percentage = (1/3)* 100
- 
+Percentage = (1/3)* 100 = 33%
+
+**Complex B Percentage calculation**
+x = 1
+y = 2 
+Percentage = (1/2)* 100 = 50%
+
+    Complex    |  Score 
+  -------------|--------
+    Complex A  |  33   
+    Complex B  |  50   
+  
 A table is displayed that shows the calculation for each complex. The data can be saved s a text file. The percentage calculated for each complex can be visualized on the complex node using colour rule or colour gradient.
 *Text label
 Ticking this option displays text labels on complex nodes. The text label can be the name or the ID of the complex and the font is fully customizable.

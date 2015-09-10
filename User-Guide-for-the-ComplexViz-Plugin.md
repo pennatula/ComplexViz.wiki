@@ -12,11 +12,41 @@ When a pathway is opened in PathVisio, clicking on any complex node displays the
 Complex component nodes for each complex node are arranged on the lower edge of the main pathway. Right clicking on a complex node in the main pathway displays the context menu which contains the option _“Highlight complex components”_. Clicking this option highlights the complex components of that complex on the bottom of the pathway.
 ### Load data
 For instructions on how to load data in PathVisio, consult the main Pathvisio Users guide ([Using experimental data in pathvisio](http://www.pathvisio.org/documentation/using-experimental-data-in-pathvisio/)).
-After data is loaded, the _“ComplexViz options”_ option become available in the **Data** tab of the menu bar. Clicking it opens a window with the following three functions:
-Mark complex components 
-Choosing this option allows the user to choose a colour for the border of each complex node. The same colour border appears around the corresponding complex components along the bottom edge of the pathway.
-### Percent scores
-Calculate the percentage of complex components fulfilling user defined criteria for each complex. These criteria can for instance be p-value or fold change. A table is displayed that shows the calculation for each complex. The data can be saved s a text file. The percentage calculated for each complex can be visualized on the complex node using colour rule or colour gradient.
 
-### Text label
+After data is loaded, the _“ComplexViz options”_ option become available in the **Data** tab of the menu bar. Clicking it opens a window with the following three functions:
+*Mark complex components
+Choosing this option allows the user to choose a colour for the border of each complex node. The same colour border appears around the corresponding complex components along the bottom edge of the pathway.
+*Percent scores
+Calculate the percentage of complex components fulfilling user defined criteria for each complex. These criteria can for instance be p-value or fold change.
+> **Calculation**
+
+> x = No. of components that meet the user defined criterion
+
+> y = Total no.of components
+
+> Percentage = (x/y) * 100
+
+Mock data for complex components
+***
+
+    ID  |  logFC |  Pvalue |  Complex
+  ______|________|_________|__________
+  1234  |  1.5   |  0.01   | Complex A
+  7653  |  0.5   |  0.06   | Complex A
+  3452  |  0.9   |  0.03   | Complex A
+  7546  |  1.7   |  0.02   | Complex B
+  8465  |  1.0   |  0.08   | Complex B
+
+User defined criterion
+***
+logFC >=1.5 AND Pvalue <= 0.05
+
+Complex A Percentage calculation
+***
+x = 1
+y = 3 
+Percentage = (1/3)* 100
+ 
+A table is displayed that shows the calculation for each complex. The data can be saved s a text file. The percentage calculated for each complex can be visualized on the complex node using colour rule or colour gradient.
+*Text label
 Ticking this option displays text labels on complex nodes. The text label can be the name or the ID of the complex and the font is fully customizable.

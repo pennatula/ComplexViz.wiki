@@ -8,6 +8,9 @@ The plugin adds a side panel _"Components"_ and a menu item _"ComplexViz Options
 ## Highlighting Complex Components
 ### Components tab in the side panel
 When a pathway is opened in PathVisio, clicking on any complex node displays the complex components of the clicked complex node in the side tab _“Components”_. When data is uploaded, the data is also visualized on these complex component nodes. Next to the complex components nodes is a list of buttons with the names of the complex components. Clicking these buttons displays the back page with the cross references of the clicked complex component on the bottom half of the side panel from all mapped databases, and the data if so loaded.
+
+![Image: Complex Components highlighted](https://github.com/pennatula/ComplexViz/blob/master/website/images/Complex_Components_highlighted.png)
+
 ### Complex node context menu
 Complex component nodes for each complex node are arranged on the lower edge of the main pathway. Right clicking on a complex node in the main pathway displays the context menu which contains the option _“Highlight complex components”_. Clicking this option highlights the complex components of that complex on the bottom of the pathway.
 ## Visualizing data

@@ -14,7 +14,7 @@ When a pathway is opened in PathVisio, clicking on any complex node displays the
 ### Complex node context menu
 Complex component nodes for each complex node are arranged on the lower edge of the main pathway. Right clicking on a complex node in the main pathway displays the context menu which contains the option _“Highlight complex components”_. Clicking this option highlights the complex components of that complex on the bottom of the pathway.
 
-![](https://github.com/pennatula/ComplexViz/blob/master/website/images/ContextMenu.png)
+![](https://github.com/pennatula/ComplexViz/blob/master/website/images/ComponentsHighlighted.png)
 
 ## Visualizing data
 ### Load data

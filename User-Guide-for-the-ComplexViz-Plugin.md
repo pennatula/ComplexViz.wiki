@@ -76,4 +76,9 @@ A table is displayed that shows the calculation for each complex. The data can b
 ### Text label
 Ticking this option displays text labels on complex nodes. The text label can be the name or the ID of the complex and the font is fully customizable.
 
-![](https://github.com/pennatula/ComplexViz/blob/master/website/images/ComplexVizPlugin2.png)
+![](https://github.com/pennatula/ComplexViz/blob/master/website/images/complexcolours.png)
+_Complexes highlighted with the same colour and percent scores visualized on complex nodes. Complexes with a percent score higher than 25 are coloured in blue the rest dark gray._
+
+Dataset : [Download]
+(https://github.com/pennatula/ComplexViz/blob/master/website/data/GEO2R_processing_%20request.pgex)
+Bridge file : [Download](http://bridgedb.org/data/gene_database/pre-release/Release80/Hs_Derby_Ensembl_80.bridge)

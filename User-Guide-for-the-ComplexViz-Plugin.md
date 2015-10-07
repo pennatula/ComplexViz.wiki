@@ -12,9 +12,17 @@ When a pathway is opened in PathVisio, clicking on any complex node displays the
 ![Components Pane](https://github.com/pennatula/ComplexViz/blob/master/website/images/ComponentsPane.png)
 
 ### Complex node context menu
-Complex component nodes for each complex node are arranged on the lower edge of the main pathway. Right clicking on a complex node in the main pathway displays the context menu which contains the option _“Highlight complex components”_. Clicking this option highlights the complex components of that complex on the bottom of the pathway.
+Complex component nodes for each complex node are arranged on the lower edge of the main pathway. Right clicking on a complex node in the main pathway displays a context menu which contains the option _“Highlight complex / components”_. Clicking this option highlights the complex components of that complex on the bottom of the pathway. 
 
-![](https://github.com/pennatula/ComplexViz/blob/master/website/images/ComponentsHighlighted.png)
+![](https://github.com/pennatula/ComplexViz/blob/master/website/images/Screenshot%20from%202015-10-07%2015:06:46.png)
+
+![](https://github.com/pennatula/ComplexViz/blob/master/website/images/Screenshot%20from%202015-10-07%2015:05:47.png)
+
+Right clicking on a complex component node in the bottom of the pathway also displays the same context menu containing the option _“Highlight complex / components”_. Clicking this option highlights the complex node to which this component belongs on the main pathway. 
+
+![](https://github.com/pennatula/ComplexViz/blob/master/website/images/Screenshot%20from%202015-10-07%2015:07:21.png)
+
+![](https://github.com/pennatula/ComplexViz/blob/master/website/images/Screenshot%20from%202015-10-07%2015:06:32.png)
 
 ## Visualizing data
 ### Load data
